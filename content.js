@@ -6,7 +6,7 @@ window.CONTENT = {
   linkedin: '',
   github: '',
   instagram: '',
-  site: 'https://njksaq.github.io',
+  site: '',
   photo: 'profile.jpg',
 
   fi: {
