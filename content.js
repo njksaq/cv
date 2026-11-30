@@ -107,7 +107,7 @@ window.CONTENT = {
     cvE2: 'Maalivahti Liigassa ja Mestiksessä (JYP, KeuPa HT, Ilves)',
     ach1: 'Liigapronssi, Ilves 2022',
     ach2: 'CHL-mestaruus, JYP 2018 (junioriopimus)',
-    refs: 'Suosittelijat pyydettäessä',
+    refs: '',
     print: 'Tallenna PDF',
     back: '← Takaisin'
   },
